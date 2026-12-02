@@ -1,0 +1,14 @@
+/**
+ * Base document styles and dark color-scheme defaults.
+ */
+@layer base {
+    :root {
+        color-scheme: dark;
+    }
+
+    body {
+        background-color: var(--color-canvas);
+        font-family: var(--font-sans);
+        color: #ffffff;
+    }
+}

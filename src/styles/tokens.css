@@ -1,0 +1,16 @@
+/**
+ * Design tokens for Shiori Deck (Tailwind CSS v4 @theme).
+ * Preserves the exact visual palette, typography, and hero backdrop of the original design.
+ */
+@theme {
+    --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+    --color-canvas: #000000;
+    --color-surface: #0f1117;
+    --color-surface-elevated: #161921;
+    --color-accent-star: #ffad49;
+    --color-brand-from: #ff5956;
+    --color-brand-to: #ee1e38;
+
+    --background-image-hero: url("/img_hero.png");
+}

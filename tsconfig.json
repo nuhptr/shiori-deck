@@ -1,0 +1,30 @@
+{
+    "include": ["**/*.ts", "**/*.tsx"],
+    "exclude": ["node_modules", "dist", ".output", ".tanstack"],
+    "compilerOptions": {
+        "target": "ES2022",
+        "jsx": "react-jsx",
+        "module": "ESNext",
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "types": ["@rsbuild/core/types"],
+        "paths": {
+            "@models/*": ["./src/models/*"],
+            "@viewmodels/*": ["./src/viewmodels/*"],
+            "@views/*": ["./src/views/*"],
+            "@styles/*": ["./src/styles/*"],
+            "@routes/*": ["./src/routes/*"],
+            "@lib/*": ["./src/lib/*"],
+            "@/*": ["./src/*"]
+        },
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "verbatimModuleSyntax": true,
+        "noEmit": true,
+        "skipLibCheck": true,
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedSideEffectImports": true
+    }
+}

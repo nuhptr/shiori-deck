@@ -1,0 +1,9 @@
+/**
+ * Custom Tailwind CSS v4 utilities for Shiori Deck.
+ */
+@utility red-gradient {
+    background: linear-gradient(92deg, var(--color-brand-from) 2.87%, var(--color-brand-to) 96.18%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
