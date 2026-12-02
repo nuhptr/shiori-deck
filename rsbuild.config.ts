@@ -19,5 +19,16 @@ export default defineConfig({
             },
         },
     },
-    plugins: [pluginTailwindcss(), tanstackStart(), nitro(), pluginReact()],
+    plugins: [
+        pluginTailwindcss(),
+        tanstackStart(),
+        nitro({
+            vercel: {
+                functions: {
+                    runtime: "nodejs24.x",
+                },
+            },
+        }),
+        pluginReact(),
+    ],
 })
